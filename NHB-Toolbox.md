@@ -463,4 +463,3 @@ debounceAction(fetchResults, 300);
     <img src="https://img.shields.io/badge/Anagram_Generator-nhb--anagram--generator-teal" alt="nhb-anagram-generator" />
   </a>
 </div>
-=
