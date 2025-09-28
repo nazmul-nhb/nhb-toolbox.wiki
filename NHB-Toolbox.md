@@ -1,5 +1,3 @@
-# NHB Toolbox
-
 > “I solve problems you face daily”
 
 <p>
